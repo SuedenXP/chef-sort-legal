@@ -1,5 +1,15 @@
 # BrainBlooms: Projektregeln
 
+## Nutzungsbedingungen – Einbau 23.11.2026
+
+Der Nutzer lässt die Nutzungsbedingungen (DE/EN) aus
+`C:\Unity Projects\RestaurantGame\Legal\terms-of-service\terms-of-service-de.md`
+und `-en.md` wortgleich in `/terms/` einbauen; die Platzhalterseite entfällt.
+Die Widerrufsbelehrung ist Abschnitt 15 dieser Texte; die separate Datei
+`withdrawal-and-refunds-de.md` (mit internem Freigabehinweis) wird nicht übernommen.
+Links auf brainblooms.de bleiben absolut. Unity-Quelle und Markdown unverändert.
+Veröffentlichung erst nach lokaler Prüfung und ausdrücklichem Go des Nutzers.
+
 ## Spiel-Datenschutzerklärung – Veröffentlichungsauftrag 03.11.2026
 
 Der Nutzer gibt die eingebaute deutsche Endfassung und ihre englische Übersetzung
