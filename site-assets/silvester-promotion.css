@@ -1,0 +1,23 @@
+/* Local draft only: New Year's Eve banner and bingo download area. */
+.draft-silvester-banner-inner { position: relative; overflow: hidden; background: #171717; color: #fff8e9; }
+.draft-silvester-banner-inner .download-banner-copy strong { color: #f0c967; }
+.draft-silvester-banner-inner .banner-download { border-color: #f0c967; background: #f0c967; color: #171717; }
+.draft-silvester-banner-inner .banner-download:hover:not(:active) { background: #fff8e9; border-color: #fff8e9; color: #171717; }
+.draft-silvester-banner-inner .banner-download:active { background: #d3a33e; border-color: #d3a33e; }
+.silvester-spark { color: #f0c967; font-size: 1.35em; line-height: 1; }
+.silvester-spark-right { position: absolute; right: 1.5rem; top: .65rem; font-size: 2rem; pointer-events: none; }
+.draft-google-play-link { border-radius: .45rem; outline-offset: 4px; }
+.draft-google-play-link:hover { filter: brightness(1.08); }
+.draft-google-play-link:active { transform: translateY(1px); }
+.silvester-download { background: #171717; color: #fff8e9; border-color: #f0c967; }
+.silvester-download .section-label, .silvester-download h3 { color: #f0c967; }
+.silvester-download .letter-copy p:not(.section-label), .silvester-download .letter-file-info { color: #fff8e9; }
+.silvester-download .pdf-download { background: #f0c967; border-color: #f0c967; color: #171717; }
+.silvester-download .pdf-download:hover:not(:active) { background: #fff8e9; border-color: #fff8e9; color: #171717; }
+.silvester-download .pdf-download:active { background: #d3a33e; border-color: #d3a33e; }
+.silvester-download .pdf-download:focus-visible, .silvester-download:focus-visible { outline-color: #f0c967; }
+.silvester-bingo-mark { display: grid; place-items: center; width: 4rem; height: 4rem; color: #f0c967; font-size: 3rem; line-height: 1; }
+@media (max-width: 700px) {
+  .silvester-spark-right { right: .75rem; }
+  .draft-silvester-banner-inner { padding-inline-end: 2.5rem; }
+}

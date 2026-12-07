@@ -34,7 +34,9 @@
       "/delete-data/index.html",
       "/site-assets/downloads/weihnachtsbrief-kleinkinder.pdf",
       "/site-assets/downloads/weihnachtsbrief-kindergarten.pdf",
-      "/site-assets/downloads/weihnachtsbrief-schulkinder.pdf"
+      "/site-assets/downloads/weihnachtsbrief-schulkinder.pdf",
+      "/site-assets/downloads/silvester-bingo.pdf",
+      "/site-assets/downloads/silvester-familienbingo.pdf"
     ]
   },
   "vars": {

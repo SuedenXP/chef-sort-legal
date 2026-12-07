@@ -9,7 +9,9 @@ const PAGES = new Set([
 const DOWNLOADS = new Set([
   "/site-assets/downloads/weihnachtsbrief-kleinkinder.pdf",
   "/site-assets/downloads/weihnachtsbrief-kindergarten.pdf",
-  "/site-assets/downloads/weihnachtsbrief-schulkinder.pdf"
+  "/site-assets/downloads/weihnachtsbrief-schulkinder.pdf",
+  "/site-assets/downloads/silvester-bingo.pdf",
+  "/site-assets/downloads/silvester-familienbingo.pdf"
 ]);
 
 export function berlinDay(date = new Date()) {

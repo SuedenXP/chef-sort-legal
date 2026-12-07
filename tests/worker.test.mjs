@@ -94,7 +94,7 @@ test("daily maintenance deletes old aggregates and respects the off switch", asy
   assert.equal(sql, "DELETE FROM daily_stats WHERE day < date('now', '-13 months')");
 });
 
-const downloadPaths = ["/site-assets/downloads/weihnachtsbrief-kleinkinder.pdf","/site-assets/downloads/weihnachtsbrief-kindergarten.pdf","/site-assets/downloads/weihnachtsbrief-schulkinder.pdf"];
+const downloadPaths = ["/site-assets/downloads/weihnachtsbrief-kleinkinder.pdf","/site-assets/downloads/weihnachtsbrief-kindergarten.pdf","/site-assets/downloads/weihnachtsbrief-schulkinder.pdf","/site-assets/downloads/silvester-bingo.pdf","/site-assets/downloads/silvester-familienbingo.pdf"];
 const downloadPath = downloadPaths[0];
 test('only an offered PDF counts as a download, including partial requests and opt-outs', () => {
   const fileRequest = request({ accept: '*/*', 'sec-fetch-dest': 'empty' });
@@ -151,7 +151,7 @@ test('a successful PDF request records one aggregate without query parameters', 
   assert.equal(await result.text(), '%PDF-1.4');
 });
 
-test('three templates are counted separately; the retired file is excluded', () => {
+test('five offered templates are counted separately; the retired file is excluded', () => {
  for(const path of downloadPaths) assert.deepEqual(classify(request(), {...url, pathname:path}), {metric:'download_request', resource:path});
  assert.equal(classify(request(), {...url, pathname:'/site-assets/downloads/brief-an-den-weihnachtsmann.pdf'}), null);
 });
