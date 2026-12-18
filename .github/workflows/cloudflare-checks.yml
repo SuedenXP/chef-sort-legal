@@ -12,6 +12,7 @@ on:
       - "tests/**"
       - "cloudflare/**"
       - "datenschutz-website/**"
+      - "my-trading-train/**"
       - ".github/workflows/cloudflare-checks.yml"
   push:
     branches: [main]
@@ -26,6 +27,7 @@ on:
       - "tests/**"
       - "cloudflare/**"
       - "datenschutz-website/**"
+      - "my-trading-train/**"
       - ".github/workflows/cloudflare-checks.yml"
 permissions:
   contents: read
@@ -38,7 +40,7 @@ jobs:
         with:
           persist-credentials: false
       - name: Prepare public website files
-        run: mkdir -p dist && cp -R index.html style.css language.js site-assets play datenschutz datenschutz-website impressum terms daten-loeschen delete-data dist/
+        run: node scripts/build-public.mjs
       - name: Run tests and validate the Worker bundle without deploying
         run: npx --yes wrangler@4.152.0 deploy --dry-run
         env:
