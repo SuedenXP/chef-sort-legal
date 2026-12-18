@@ -13,7 +13,8 @@ await mkdir(output, { recursive: true });
 // Explicit public allowlist: never publish project files, credentials or originals.
 for (const name of [
   'index.html', 'style.css', 'language.js', 'app-ads.txt', 'site-assets', 'play', 'datenschutz',
-  'datenschutz-website', 'impressum', 'terms', 'daten-loeschen', 'delete-data'
+  'datenschutz-website', 'impressum', 'terms', 'daten-loeschen', 'delete-data',
+  'my-trading-train'
 ]) {
   await cp(resolve(root, name), resolve(output, name), { recursive: true });
 }
