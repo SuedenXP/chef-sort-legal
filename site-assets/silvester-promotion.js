@@ -43,14 +43,18 @@
   }
 
   const christmas = document.querySelector('#weihnachtsvorlagen');
-  if (!christmas) return;
+  if (christmas) christmas.remove();
+  const booksSection = document.querySelector('#malbuecher .wrap');
+  if (!booksSection) return;
   const bingo = document.createElement('aside');
   bingo.className = 'letter-download silvester-download';
   bingo.id = 'silvester-bingo';
   bingo.tabIndex = -1;
   bingo.setAttribute('aria-labelledby', 'silvester-bingo-title');
   bingo.innerHTML = `<div class="letter-download-inner"><span class="silvester-bingo-mark" aria-hidden="true">★</span><div class="letter-copy"><p class="section-label">${lang('Zum Ausdrucken', 'Print at home')}</p><h3 id="silvester-bingo-title">${lang('Silvester-Bingo für den Jahreswechsel.', 'New Year’s Eve bingo for the whole family.')}</h3><p>${lang('Zwei verschiedene Bingo-Spiele für gemeinsame Silvestermomente. Beide PDFs sind auf Deutsch und können direkt ausgedruckt werden.', 'Two bingo games for shared New Year’s Eve moments. Both PDFs are in German and ready to print.')}</p></div><div class="letter-download-action"><div class="letter-template"><a class="pdf-download" href="site-assets/downloads/silvester-bingo.pdf" download="silvester-bingo.pdf" aria-describedby="silvester-file-bingo">${downloadIcon}${lang('Silvester-Bingo', 'New Year’s Eve bingo')}</a><p class="letter-file-info" id="silvester-file-bingo">${lang('PDF · Deutsch · 6 Karten', 'PDF · German · 6 cards')}</p></div><div class="letter-template"><a class="pdf-download" href="site-assets/downloads/silvester-familienbingo.pdf" download="silvester-familienbingo.pdf" aria-describedby="silvester-file-family">${downloadIcon}${lang('Familienbingo', 'Family bingo')}</a><p class="letter-file-info" id="silvester-file-family">${lang('PDF · Deutsch · 6 Karten', 'PDF · German · 6 cards')}</p></div></div></div>`;
-  christmas.parentNode.insertBefore(bingo, christmas);
+  const bookSpread = booksSection.querySelector('.book-spread');
+  if (bookSpread) bookSpread.before(bingo);
+  else booksSection.append(bingo);
 
   const syncLanguage = () => {
     const current = document.documentElement.lang === 'en' ? 'en' : 'de';
