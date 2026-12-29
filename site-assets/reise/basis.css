@@ -1,0 +1,33 @@
+@font-face{font-family:Bevan;src:url(schriften/Bevan-Regular.ttf);font-display:swap}
+@font-face{font-family:Bricolage;src:url(schriften/BricolageGrotesque.ttf);font-weight:200 800;font-display:swap}
+@font-face{font-family:Figtree;src:url(schriften/Figtree.ttf);font-weight:300 900;font-display:swap}
+@font-face{font-family:"Titan One";src:url(/site-assets/fonts/TitanOne-Regular.ttf);font-display:swap}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-size:1.0625rem;line-height:1.5;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3,p,ul,figure{margin:0}ul{padding:0;list-style:none}
+h1,h2,h3{text-wrap:balance}p{text-wrap:pretty}
+a{color:inherit;text-underline-offset:.22em}button{font:inherit;color:inherit}
+html[lang=en] [data-lang=de],html[lang=de] [data-lang=en]{display:none!important}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+:focus-visible{outline:3px solid var(--fokus,currentColor);outline-offset:4px}
+main:focus{outline:0}
+.sprung{position:absolute;left:1rem;top:.5rem;z-index:20;padding:.75rem 1rem;background:#fff;color:#111;transform:translateY(-200%)}.sprung:focus{transform:none}
+.entwurf-leiste{display:flex;flex-wrap:wrap;justify-content:center;gap:0 .25rem;background:#16181a;color:#fff;font:500 .875rem/1.2 system-ui,sans-serif}
+.entwurf-leiste a{display:flex;align-items:center;min-height:44px;padding:0 .8rem;text-decoration:none}
+.entwurf-leiste a[aria-current]{background:#fff;color:#16181a}
+.entwurf-leiste a:focus-visible{outline-offset:-5px}
+.entwurf-leiste{--fokus:#fff}.entwurf-leiste a[aria-current]{--fokus:#16181a}
+.sprache{display:flex}
+.sprache button{min-width:44px;min-height:44px;border:0;background:none;cursor:pointer;font-weight:600;border-radius:.5rem}
+.knopf,.textlink,.recht a,.social a{display:inline-flex;align-items:center;min-height:44px}
+.aktionen{display:flex;flex-wrap:wrap;align-items:center;gap:.75rem 1.5rem}
+.play-badge{display:block;width:11.5rem;margin:-.5rem 0}html[lang=en] .play-badge{width:13rem;margin:-.8rem}
+.mail{display:inline-block;min-height:44px;align-content:center}
+.recht{display:grid;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr));gap:2rem}
+.recht h3{font-size:1rem;margin-bottom:.25rem}.recht a{display:flex;text-decoration:none}
+.pdf{display:flex;flex-direction:column;justify-content:center;min-height:44px;text-decoration:none}
+@media(hover:hover) and (pointer:fine){.entwurf-leiste a:not([aria-current]):hover{background:#3a3e42}.entwurf-leiste a[aria-current]:hover{background:#d3d8dc}.recht a:hover,.social a:hover{text-decoration:underline;text-decoration-thickness:3px}.textlink:hover{text-decoration-thickness:3px}.play-badge:hover{filter:brightness(1.35)}}
+.play-badge:active,.recht a:active,.social a:active,.textlink:active,.entwurf-leiste a:active{opacity:.65}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}

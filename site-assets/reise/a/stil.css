@@ -1,0 +1,118 @@
+:root{--ink:#13302c;--nacht:#0a2b4c;--papier:#fff6d8;--honig:#f5a81c;--braun:#5a2d10;--spur:92px;--gx:clamp(1rem,3vw,3.5rem);--links:calc(var(--gx) + var(--spur) + clamp(2rem,4vw,4.5rem));--rechts:clamp(1.25rem,4vw,4.5rem);--fokus:#13302c;
+--welle:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 60' preserveAspectRatio='none'%3E%3Cpath d='M0 60V28C120 4 230 2 360 20s250 34 390 14S1010 0 1130 14s210 34 310 16v30z'/%3E%3C/svg%3E")}
+body{font-family:Figtree,system-ui,sans-serif;color:var(--ink);background:#0a2b4c}
+h1,h2,h3{font-family:Bevan,Georgia,serif;font-weight:400;line-height:1.1}
+[hidden]{display:none!important}
+/* Kopf: Logo ragt wie bisher in das Titelbild */
+.kopf{position:relative;z-index:4;background:linear-gradient(#fffdf4,#fdf3d3);box-shadow:0 3px 0 var(--honig),0 8px 18px #06234055}
+.kopf-innen{display:flex;align-items:center;gap:1rem 1.25rem;height:5rem;padding:0 var(--rechts) 0 var(--gx)}
+.logo{width:clamp(13rem,22vw,20rem);margin-bottom:-2.6rem;filter:drop-shadow(0 5px 5px #06234066)}
+.nav{display:flex;gap:.6rem;margin-left:auto}
+.nav a,.fahrplan button{display:flex;align-items:center;min-height:48px;padding:0 1.15rem;border:2px solid #b9741a;border-radius:.85rem;background:linear-gradient(#ffe9a6,#f7c65a);box-shadow:inset 0 2px #fff9,inset 0 -4px #d9942b,0 4px 0 #8a4f14;color:#3b1d08;font-weight:750;text-decoration:none;cursor:pointer;transition:filter .15s,transform .12s}
+.sprache [aria-pressed=true]{background:#0f5f57;color:#fff}
+/* Titelbild */
+.start{isolation:isolate;position:relative;display:flex;align-items:center;min-height:clamp(38rem,52vw,56rem);overflow:hidden;color:#fff;--fokus:#fff}
+.start-bild img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 40%}
+.start::before{content:"";position:absolute;z-index:1;inset:0;background:linear-gradient(90deg,#062a52e0 0,#07386bbd 30%,#07386b00 54%)}
+.start-text{position:relative;z-index:2;display:grid;gap:1.1rem;justify-items:start;width:min(48%,42rem);padding:4.5rem 0 7rem var(--gx)}
+.mtt-logo{width:min(100%,clamp(19rem,31vw,31rem));margin-left:-.5rem;filter:drop-shadow(0 10px 12px #03182f99)}
+h1 span,.kueche h2 span{display:block}h1{font-size:clamp(2.2rem,3.7vw,4rem)}
+h1,.kueche h2{color:#fff8dc;text-shadow:0 2px 0 #06233f,0 4px 10px #03182fcc}.gold{color:#ffd24a}
+.lead{font-size:clamp(1.1rem,1.4vw,1.35rem);font-weight:550;max-width:34ch;text-shadow:0 1px 4px #03182f}
+.knopf{padding:.4rem 1.6rem;min-height:54px;border-radius:.95rem;border:2px solid #f6ffdc;background:linear-gradient(#c9f06a,#82c62f);box-shadow:inset 0 2px #ffffffa8,inset 0 -5px #55931c,0 0 0 2px #2f5a12,0 7px 14px #0006;color:#17320a;font-weight:800;font-size:1.1rem;text-decoration:none;transition:filter .15s,transform .12s}
+.knopf:active,.nav a:active,.fahrplan button:active{transform:translateY(3px);filter:brightness(.9)}
+.bald{display:flex;align-items:center;gap:.75rem;font-weight:750;line-height:1.2;text-shadow:0 1px 4px #03182f}.bald img{width:58px;border-radius:.8rem;border:2px solid #ffe9a6}
+/* Strecke mit den echten Spiel-Sprites */
+.strecke{position:relative;margin-top:-3.5rem}
+.gleis{position:absolute;z-index:3;top:2.6rem;bottom:0;left:var(--gx);width:var(--spur);background:url(bilder/track.webp) center top/100% auto;filter:drop-shadow(0 5px 4px #0005)}
+.zug{position:sticky;top:26vh;width:178px;margin-left:calc((var(--spur) - 178px)/2);padding-top:1px;transform:rotate(180deg);filter:drop-shadow(0 -9px 6px #0007)}
+.zug img{width:100%}.zug img+img{margin-top:-29px}
+.halt{position:relative;overflow:clip;padding:clamp(6rem,9vw,9rem) var(--rechts) clamp(8rem,11vw,11rem) var(--links)}
+.halt+.halt{margin-top:-3.5rem}
+.halt{-webkit-mask:var(--welle) top/100% 60px no-repeat,linear-gradient(#000 0 0) 0 59px/100% calc(100% - 59px) no-repeat;mask:var(--welle) top/100% 60px no-repeat,linear-gradient(#000 0 0) 0 59px/100% calc(100% - 59px) no-repeat}
+.schild{position:relative;width:fit-content;margin-bottom:1.75rem;padding:.42em .85em .5em;border:4px solid #6d3512;border-radius:.3em;background:url(/play/img/shelf-board.png) center/100% 100%;box-shadow:inset 0 3px #ffd79a88,inset 0 -6px #6d351266,0 6px 0 #4a2209,0 14px 18px #0004;color:#fff5d6;font-size:clamp(2rem,3.7vw,3.6rem);text-shadow:0 2px 0 #5a2708,0 3px 6px #3a1804}
+.schild::before,.schild::after{content:"";position:absolute;top:50%;width:13px;height:13px;margin-top:-6px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff2b8,#d08a1d 60%,#7a4310);box-shadow:0 1px 2px #0008}.schild::before{left:.35em}.schild::after{right:.35em}.schild span{position:relative;display:inline-block;padding:0 .15em}
+.gross{max-width:46ch;font-size:clamp(1.2rem,1.55vw,1.5rem);line-height:1.4;font-weight:550}
+.deko{position:absolute;filter:drop-shadow(0 10px 6px #0004)}
+.wiese{background:#a3da38 url(bilder/boden-gras.webp) 0 0/520px}
+.d1{width:clamp(9rem,15vw,15rem);right:-3rem;top:3rem}.d2{width:clamp(7rem,10vw,10rem);right:9vw;top:4.5rem}.d3{width:92px;right:24vw;top:9rem}.d4{width:100px;right:6vw;bottom:5.5rem}.d5{width:120px;right:8vw;top:6rem}
+/* Haltestellen */
+.reise{position:relative;margin-top:2.75rem}
+.reise-halt{position:relative;display:grid;grid-template-columns:minmax(0,1fr) clamp(11rem,19vw,18.5rem);align-items:end;margin-bottom:2rem}
+.reise-bild,.karten li{border:4px solid var(--papier);border-radius:1.6rem;outline:3px solid var(--honig);box-shadow:0 10px 0 #4b2a0f80,0 22px 32px #1a330055}
+.reise-bild{grid-area:1/1/2/3;width:100%;aspect-ratio:16/8.4;object-fit:cover}
+.reise-handy{grid-area:1/2;z-index:1;margin:0 2.25rem -2.5rem -2.25rem}.reise-handy img{border:7px solid #12262b;border-radius:1.9rem;box-shadow:0 0 0 2px #f4d58a,0 18px 30px #0008;transform:rotate(3deg)}
+.reise-text{grid-area:1/1;z-index:1;align-self:end;justify-self:start;max-width:27rem;margin:1.5rem;padding:1.1rem 1.5rem 1.3rem;border:3px solid var(--honig);border-radius:1.2rem;background:var(--papier);box-shadow:0 5px 0 #7a4310}
+.reise-text h3{font-size:1.7rem;margin-bottom:.3rem}
+.aktiv .reise-halt{margin:0}.aktiv .reise-halt:not([hidden]) .reise-bild{animation:ein .3s ease-out}@keyframes ein{from{opacity:.35}}
+.fahrplan{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin:2rem clamp(13rem,21vw,20rem) 0 0}
+.fahrplan button{gap:.7rem;min-height:58px;padding:0 1rem 0 .6rem;text-align:left;line-height:1.15}
+.nr{display:grid;place-items:center;flex:none;width:36px;height:36px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffe27a,#ff9d14 70%);box-shadow:inset 0 0 0 3px #e07c0a,0 1px 2px #0005;color:#6b2f02;font-weight:850}
+.fahrplan [aria-pressed=true]{border-color:#073f39;background:linear-gradient(#1d8f7f,#0f5f57);box-shadow:inset 0 2px #7fe0d0aa,inset 0 -4px #083f39,0 4px 0 #062d29;color:#fff}
+.karten{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(1.25rem,2.4vw,2.5rem);margin-top:clamp(4rem,6vw,6rem)}
+.karten li{overflow:hidden;background:var(--papier)}.karten img{width:100%;aspect-ratio:16/10;object-fit:cover}.karten div{padding:1.2rem 1.5rem 1.6rem}.karten h3{font-size:1.55rem;margin-bottom:.35rem}
+/* Chef Sort */
+.kueche{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,7fr);gap:2rem clamp(1.5rem,3vw,3.5rem);align-items:center;min-height:52rem;background:linear-gradient(90deg,#04203fcc,#04203f66 45%,#04203f00 70%),url(/site-assets/images/chef-sort-pantry-trios-v2-1983.jpg) 60% bottom/cover;color:#fff;--fokus:#fff}
+.kueche-text{display:grid;gap:1.25rem;justify-items:start}.chef-logo{width:min(100%,33rem);filter:drop-shadow(0 10px 12px #03182f99)}.kueche h2{font-size:clamp(2rem,3.2vw,3.3rem)}.kueche-text>p{max-width:46ch;font-weight:550;font-size:1.125rem;text-shadow:0 1px 4px #03182f}
+.kueche-bilder{position:relative;height:42rem}.kueche-bilder>img{position:absolute;width:auto;border:6px solid #0d2540;border-radius:1.5rem;box-shadow:0 0 0 2px #f4d58a,0 22px 34px #000a}
+.vorn{height:36rem;left:2%;top:1rem;transform:rotate(-5deg)}.hinten{height:35rem;right:1%;top:3rem;transform:rotate(7deg)}
+.trio{position:absolute;left:12%;bottom:.5rem;padding:.8rem .8rem .7rem;border:4px solid #ffe08a;border-radius:1.3rem;background:linear-gradient(#2076d2,#0d4c9c);box-shadow:0 14px 24px #0009;transform:rotate(-3deg);text-align:center;font-weight:800}
+.trio div{display:flex;gap:.5rem;margin-bottom:.5rem}.trio div span{display:grid;place-items:center;width:6rem;height:6.4rem;border-radius:.8rem;background:#f8ecc8;box-shadow:inset 0 -4px #d9c08a}.trio div img{max-height:5.4rem;width:auto}
+/* Malbücher: jedes Buch steht in der gemalten Welt seiner eigenen Rückseite */
+.buecher{background:#fff1cf}
+.buch-intro{display:grid;grid-template-columns:auto minmax(0,1fr);gap:1rem clamp(2rem,4vw,4rem);align-items:center}.motto,.druck-kopf h3{font-family:Bevan,Georgia,serif;font-size:clamp(1.8rem,2.9vw,2.9rem);line-height:1.12;color:#8f1822}
+.baende{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(1.75rem,2.6vw,2.75rem);margin-top:2.75rem}
+.band{position:relative;isolation:isolate;overflow:hidden;display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);gap:clamp(1.1rem,1.8vw,2rem);align-items:center;padding:clamp(1.25rem,1.9vw,2.1rem);border:4px solid #fffdf4;border-radius:1.6rem;box-shadow:0 0 0 3px var(--rand),0 9px 0 3px var(--tief),0 24px 32px #5a2d1040}
+.farm{--rand:#4f9a1c;--tief:#2f6410;background:linear-gradient(#4db7f5,#c9ecff 45%)}.tiere{--rand:#d9791f;--tief:#8a4310;background:linear-gradient(#7d86b8,#f6b45f 45%,#e0913c 62%,#a8682a)}.herbst{--rand:#c8571b;--tief:#7d2f0c;background:linear-gradient(#ffd98a,#f7ab4a 60%)}
+.band::before,.tiere::after{content:"";position:absolute;z-index:-1;left:0;right:0}
+.farm::before{top:24%;bottom:0;background:url(bilder/welt-farm.webp) center top/cover;-webkit-mask:linear-gradient(#0000,#000 9%);mask:linear-gradient(#0000,#000 9%)}
+.herbst::before{bottom:0;height:62%;background:url(bilder/welt-herbst.webp) 30% bottom/cover;-webkit-mask:linear-gradient(#0000,#000 45%);mask:linear-gradient(#0000,#000 45%)}
+.tiere::before{bottom:0;height:46%;background:url(bilder/welt-tiere.webp) left bottom/cover;-webkit-mask:linear-gradient(#0000,#000 35%);mask:linear-gradient(#0000,#000 35%)}
+.tiere::after{top:0;height:44%;background:url(bilder/welt-tiere-oben.webp) left top/cover;-webkit-mask:linear-gradient(#000 55%,#0000);mask:linear-gradient(#000 55%,#0000)}
+.band-bild{display:block;perspective:1100px;border-radius:.4rem;cursor:zoom-in}
+.band-dreh{position:relative;display:block;aspect-ratio:480/700;transform-style:preserve-3d;transition:transform .5s cubic-bezier(.3,.7,.3,1)}
+.band-dreh img{position:absolute;inset:0;width:100%;height:100%;object-fit:fill;border:3px solid #fff;border-radius:3px 7px 7px 3px;-webkit-backface-visibility:hidden;backface-visibility:hidden;box-shadow:inset 0 0 0 1px #0002,2px 2px 0 #fff,4px 4px 0 #d8c9a6,6px 6px 0 #fff,8px 8px 0 #b9a67c,14px 20px 22px #1a120a80}
+.wenden .vorn-zu,.umgedreht .hinten-zu{display:none}.umgedreht .wenden .vorn-zu{display:inline}.rueckseite{transform:rotateY(180deg)}.umgedreht .band-dreh{transform:rotateY(180deg)}
+.band-text{display:grid;gap:.7rem;padding:1.15rem 1.15rem 1.25rem;border-radius:1.1rem;background:#fffaf0;box-shadow:0 4px 0 #0003,0 10px 18px #1a120a40}
+.band-text h3{font-size:clamp(1.3rem,1.65vw,1.7rem);overflow-wrap:break-word}.band-sprache{width:fit-content;padding:.1rem .7rem;border-radius:1rem;background:#13302c;color:#fff;font-size:.9rem;font-weight:700}
+.band-text ul{display:grid;gap:.35rem;margin:0;padding:0;list-style:none;line-height:1.3}.band-text li{position:relative;padding-left:1.5rem}.band-text li::before{content:"";position:absolute;left:0;top:.22em;width:.85em;height:.85em;border-radius:50%;background:var(--rand);box-shadow:inset 0 -2px #0003}
+.band-text .knopf{display:flex;align-items:center;justify-content:center;margin-top:.35rem;padding:.4rem .6rem;font-size:1.02rem;text-align:center;line-height:1.2}
+.wenden{min-height:46px;padding:.35rem .9rem;border:2px solid #b9741a;border-radius:.85rem;background:linear-gradient(#fff3c9,#f9d582);box-shadow:inset 0 -3px #d9942b;color:#3b1d08;font:inherit;font-weight:750;cursor:pointer;transition:filter .15s,transform .12s}.wenden:active,.blatt:active,.social a:active{transform:translateY(2px);filter:brightness(.92)}
+.buch-gross{width:min(94vw,76rem);max-height:94vh;margin:auto;padding:1.1rem 1.4rem 1.5rem;border:4px solid var(--honig);border-radius:1.4rem;background:var(--papier);color:var(--ink);overflow:auto}.buch-gross::backdrop{background:#1a0d04c9}
+.buch-gross-kopf{position:sticky;top:-1.1rem;z-index:1;display:flex;align-items:center;justify-content:space-between;gap:1rem;margin-bottom:1rem;padding:.5rem 0;background:var(--papier)}.buch-gross h2{font-size:clamp(1.2rem,2vw,1.8rem)}
+.buch-gross-bilder{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;justify-items:center}.buch-gross-bilder img{width:auto;height:auto;max-width:100%;max-height:calc(94vh - 8.5rem);border-radius:.4rem;box-shadow:0 6px 16px #0005}
+/* Zum Ausdrucken: die Blätter selbst sind die Downloads */
+.druck-kopf{margin-top:clamp(4.5rem,6.5vw,6.5rem)}.druck-kopf h3{margin-bottom:.4rem}
+.mappen{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:clamp(1.5rem,2.2vw,2.25rem);margin-top:1.75rem}
+.mappe{padding:1.6rem clamp(1.1rem,1.8vw,1.9rem) 1.9rem;border-radius:1.6rem;color:#fff;box-shadow:0 9px 0 #0003,0 24px 32px #5a2d1040;--fokus:#fff}
+.silvester{background:linear-gradient(#26337a,#10163c)}.advent{background:linear-gradient(#c22a35,#8f1822)}
+.mappe h4{margin:0 0 1.2rem;font:400 clamp(1.3rem,1.8vw,1.75rem)/1.15 Bevan,Georgia,serif}
+.blaetter{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:clamp(1rem,1.5vw,1.5rem)}
+.blatt{display:flex;flex-direction:column;gap:.9rem;color:#fff;text-decoration:none;border-radius:.5rem;transition:transform .15s,filter .15s}.blatt img{width:100%;height:auto;border-radius:.25rem;background:#fff;box-shadow:0 8px 16px #0007;transition:transform .18s ease-out}
+.blatt-text{position:relative;display:grid;align-content:start;gap:.1rem;padding-right:2.4rem;line-height:1.3}.blatt strong{font-size:1.08rem;text-decoration:underline;text-underline-offset:.2em;text-decoration-thickness:2px}
+.blatt-text::after{content:"";position:absolute;right:0;top:.1rem;width:24px;height:24px;background:#ffd24a;clip-path:polygon(38% 0,62% 0,62% 42%,84% 42%,50% 76%,16% 42%,38% 42%,38% 0,0 0,0 100%,100% 100%,100% 86%,0 86%,0 0)}
+.folgen{display:flex;flex-wrap:wrap;align-items:center;gap:.25rem 1.5rem;margin-top:3rem}.folgen p{font-weight:700;font-size:1.15rem}.social{display:flex;flex-wrap:wrap;gap:.75rem}.social a{display:flex;align-items:center;min-height:48px;padding:0 1.2rem;border:2px solid #b9741a;border-radius:.85rem;background:linear-gradient(#ffe9a6,#f7c65a);box-shadow:inset 0 2px #fff9,inset 0 -4px #d9942b;color:#3b1d08;font-weight:750;text-decoration:none;transition:filter .15s,transform .12s}
+/* Videos */
+.videos{background:#e6f0fa url(bilder/boden-schnee.webp) 0 0/560px}
+.kino{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(2rem,4vw,4.5rem);align-items:center;margin-top:3rem}
+.fotos{position:relative;aspect-ratio:16/10.6}.fotos img{position:absolute;width:86%;left:5%;top:9%;border:9px solid #fff;border-radius:.6rem;box-shadow:0 12px 26px #17375a55}
+.fotos img:nth-child(1){transform:rotate(9deg) translate(7%,-4%)}.fotos img:nth-child(2){transform:rotate(5deg) translate(4%,-3%)}.fotos img:nth-child(3){transform:rotate(-6deg) translate(-3%,-1%)}.fotos img:nth-child(4){transform:rotate(-1deg)}
+.video-text{display:grid;gap:1.5rem}
+/* Ende */
+.ende{padding-bottom:3rem;background:linear-gradient(#0b1d2bb3,#0b1d2bf2 70%),url(../bilder/breit-Viadukt.webp) center 35%/cover;color:#fff;--fokus:#fff}
+.ende .gross{max-width:none;margin-bottom:3rem}.mail{font-weight:750;overflow-wrap:anywhere}.copy{margin-top:3rem}.recht h3{font-family:inherit;font-weight:800;color:#ffd24a}
+@media(hover:hover) and (pointer:fine){.nav a:hover,.fahrplan button:hover{filter:brightness(1.1) saturate(1.15);transform:translateY(-2px)}.nav a:active,.fahrplan button:active{transform:translateY(3px);filter:brightness(.9)}.sprache button:hover{background:#d4ecd9}.sprache [aria-pressed=true]:hover{background:#0a443e}.knopf:hover{filter:brightness(1.1);transform:translateY(-2px)}.knopf:active{transform:translateY(3px);filter:brightness(.9)}.band-bild:hover{filter:brightness(1.05)}.band-bild:hover .band-dreh{transform:translateY(-6px) rotateY(-9deg)}.umgedreht .band-bild:hover .band-dreh{transform:translateY(-6px) rotateY(171deg)}.wenden:hover,.social a:hover{filter:brightness(1.07) saturate(1.2);transform:translateY(-2px)}.wenden:active,.social a:active{transform:translateY(2px);filter:brightness(.92)}.blatt:hover img{transform:translateY(-6px) rotate(-1deg)}.blatt:hover strong{text-decoration-thickness:4px}.mail:hover{text-decoration-thickness:3px}}
+@media(max-width:1180px){.nav{gap:.4rem}.nav a{padding:0 .7rem;font-size:.95rem}.logo{width:13rem}.fahrplan{margin-right:0}.reise-handy{margin-bottom:-1rem}}
+@media(max-width:1000px){:root{--spur:64px}.zug{width:124px;margin-left:calc((var(--spur) - 124px)/2)}.zug img+img{margin-top:-20px}
+.kopf-innen{flex-wrap:wrap;height:auto;padding:.6rem 1.25rem .8rem}.logo{margin:0;width:11rem}.kopf .sprache{margin-left:auto}.nav{order:3;width:100%;margin:0}.nav a{flex:1;justify-content:center}
+.kueche,.kino{grid-template-columns:minmax(0,1fr)}.kueche-bilder{height:38rem}.karten{grid-template-columns:1fr}.karten li{display:grid;grid-template-columns:2fr 3fr;align-items:center}.karten img{height:100%}.baende,.mappen{grid-template-columns:minmax(0,1fr)}.band{grid-template-columns:minmax(0,17rem) minmax(0,1fr)}.fahrplan{grid-template-columns:1fr 1fr}.d2,.d3{display:none}}
+@media(max-width:760px){:root{--spur:34px;--gx:9px;--links:58px;--rechts:1rem}.zug{width:66px;margin-left:calc((var(--spur) - 66px)/2)}.zug img+img{margin-top:-11px}
+.nav{gap:.3rem}.nav a{padding:0 .35rem;font-size:.8125rem;line-height:1.1;text-align:center;border-radius:.7rem}
+.start{display:block;min-height:0;background:#0a3a6e;padding-bottom:3rem}.start::before{background:linear-gradient(#0a3a6e00 45%,#0a3a6e 62%);height:27rem;bottom:auto}.start-bild img{height:27rem;bottom:auto;object-position:20% 30%}.start-text{width:auto;padding:17.5rem 1.25rem 2.5rem;gap:.9rem}.mtt-logo{width:15.5rem}h1{font-size:2.15rem}
+.schild{font-size:min(1.75rem,6.9vw);border-width:3px;padding-inline:1.1em}.d1{width:6.5rem;right:-2.4rem;top:3.4rem}.d4{width:66px}.d5{width:74px;right:1rem;top:5.4rem}
+.reise-halt{display:block}.reise-bild{aspect-ratio:4/3.4;border-width:3px;border-radius:1.2rem}.reise-handy{display:none}.reise-text{margin:-2rem .6rem 0;position:relative;padding:.9rem 1.1rem 1.1rem}.fahrplan{gap:.6rem;margin-top:1.4rem}.fahrplan button{padding:0 .5rem 0 .4rem;font-size:.95rem;gap:.45rem}.nr{width:30px;height:30px}
+.karten li{display:block}.karten img{height:auto}.halt{padding-block:5.5rem 6.5rem}
+.kueche{background-image:linear-gradient(#04203fd9 60%,#04203f33),url(/site-assets/images/chef-sort-pantry-trios-v2-1200.jpg);background-position:0 0,70% bottom}.kueche-bilder{height:27rem}.vorn{height:22rem;left:-2%}.hinten{height:21rem;right:-2%}.trio{left:4%;padding:.5rem;font-size:.9rem}.trio div span{width:4rem;height:4.4rem}.trio div img{max-height:3.6rem}
+.buch-intro{grid-template-columns:minmax(0,1fr)}.band{grid-template-columns:minmax(0,1fr);padding:1.4rem 1.1rem 1.1rem}.band-bild{width:min(74%,15rem);margin:0 auto .4rem}.farm::before{top:14%}.tiere::before,.tiere::after{height:26%}.herbst::before{height:46%}
+.blaetter{grid-auto-flow:row}.blatt{flex-direction:row;align-items:center}.blatt img{width:5.2rem;flex:none}.blatt-text{flex:1;min-width:0}
+.buch-gross{padding-inline:.9rem}.buch-gross-bilder{grid-template-columns:minmax(0,1fr)}.buch-gross-bilder img{max-height:none}}

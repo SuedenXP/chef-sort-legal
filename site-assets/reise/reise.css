@@ -1,0 +1,131 @@
+﻿@import "mix/stil.css";
+:root{--hell:#e4f4ef;--papierton:#fff9e9}
+.kopf{background:#fffae9;box-shadow:0 2px 0 #f4c66b,0 5px 16px #06234022}
+.kopf-innen{height:5.25rem;padding-inline:5vw}
+.kopf .logo{width:clamp(12rem,18vw,17rem);margin:0;filter:drop-shadow(0 3px 3px #692f1026)}
+.nav a{font:800 1.06rem Figtree,sans-serif;letter-spacing:0;border:none;color:#154a41;background:none;box-shadow:none;padding:0 1rem;text-shadow:none}
+.sprache{background:#edeada;border-radius:2rem;padding:3px}
+.sprache button{border-radius:50%;font-size:.92rem}
+.menue,.spruenge{display:none}
+.start::before{background:linear-gradient(90deg,#06274ef5,#063566cd 25%,#08346300 54%)}
+.start-text{padding:3rem 0 6rem 6vw;gap:1rem}
+.mtt-logo{width:min(95%,26vw);margin-bottom:.55rem}
+h1{font-size:clamp(2.35rem,3.8vw,4.2rem)}
+.lead{max-width:35ch}
+.aktionen{gap:1rem}
+.start .aktionen{margin-top:.65rem}
+.knopf{border-radius:2rem;box-shadow:inset 0 -4px #599027,0 5px 12px #04182f55}
+.start .knopf::after{content:"";width:.55rem;height:.55rem;border:solid currentColor;border-width:0 3px 3px 0;transform:rotate(45deg);margin:-4px 0 0 .85rem}
+.bald img{display:none}
+.bald{font-size:.95rem;color:#fff4d8}
+.wiese{background-color:#d6eca9;background-blend-mode:soft-light;padding-top:6rem}
+.einstieg{display:flex;gap:2rem;align-items:center;justify-content:space-between;margin-bottom:2rem}
+.einstieg .gross{margin:1rem 0 0;max-width:49ch}
+.jetzt{position:relative;inset:auto;flex:none;margin:0 2vw 0 0;border:2px solid #fff9db;box-shadow:0 5px 14px #38501c33;background:#fff9e7;padding:1rem;font-size:.95rem}
+.jetzt::after{content:"›";border-left:2px dashed #caac74;padding-left:1rem;font:bold 2rem Figtree}
+.d3{display:none}
+.station{display:flex;align-items:center;width:fit-content;gap:.55rem;font:850 .88rem Figtree,sans-serif;letter-spacing:.11em;text-transform:uppercase;color:#155145}
+.station::before{content:"";width:.95rem;height:.95rem;background:#ffc340;box-shadow:inset 0 0 0 3px currentColor;border-radius:50%}
+.einstieg .station{margin-bottom:1rem}
+.hell-kopf .station{grid-column:1/-1}
+.kueche .station{color:#ffe396}
+.gleis{bottom:4.5rem}
+.tunnel{position:absolute;bottom:-1rem;left:-32%;width:164%;height:28%;z-index:2;max-height:14rem;background:linear-gradient(90deg,#563729,#ab7851 14%,#d89a61 50%,#986343 86%,#543729);border-radius:50% 50% 12% 12% / 24% 24% 6% 6%;box-shadow:0 6px 12px #35261955}
+.tunnel::before{content:"";position:absolute;inset:0 6% 15%;border-radius:50% 50% 0 0 / 28% 28% 0 0;background:repeating-linear-gradient(#846043 0 5px,#b18a62 5px 22px);border-top:12px solid #443229}
+.reise-bild,.karten li,.band,.mappe{outline:none;box-shadow:0 4px 0 #79562c22,0 14px 28px #43310b20}
+.kueche{background-image:linear-gradient(100deg,#331922ed,#4f2836a3 45%,#ffb45012 80%),url(/site-assets/images/chef-sort-pantry-trios-v2-1983.jpg)}
+.papier{background:radial-gradient(#c1934c28 1px,transparent 1.2px) 0 0/19px 19px,var(--papierton)}
+.mappe{color:#163f39;background:#d8efed;--fokus:#16443a}
+.mappen{grid-template-columns:minmax(0,1fr)}
+@media(min-width:761px){
+ .silvester .blatt{flex-direction:row;align-items:center}
+ .silvester .blatt img{width:35%;max-width:12rem}
+ .silvester .blatt-text{flex:1}
+}
+.mappe .blatt{color:inherit}
+.blatt-text::after{background:#146355}
+.blatt img{box-shadow:0 4px 10px #48241726}
+#videos{background:linear-gradient(#ddf2ff,#f9fcf0 70%,#d4ecaf)}
+.fuss{position:relative}
+.fuss::before{content:"";position:absolute;bottom:100%;right:5%;width:10rem;height:6rem;background:url(a/bilder/tree.webp) right bottom/6rem no-repeat,url(a/bilder/hase.webp) left bottom/4rem no-repeat}
+.vergleich{display:flex;justify-content:center;gap:1rem;margin-top:1rem}
+.vergleich a{display:grid;align-items:center;grid-auto-flow:column;min-height:44px;padding:.5rem;color:#ffdf91}
+.vergleich a:active{color:white}
+@media(hover:hover) and (pointer:fine){
+ .nav a:hover,.menue:hover{background:#ffe399;filter:none;transform:none}
+ .vergleich a:hover{color:white;text-decoration-thickness:3px}
+}
+.nav a:active,.menue:active{background:#f7c25c;transform:none}
+@media(max-width:1000px){
+ .kopf-innen{flex-wrap:nowrap;gap:.5rem;height:4.5rem;padding:0 4vw}
+ .kopf .logo{width:min(43vw,13rem)}
+ .menue{order:3;display:grid;place-items:center;width:44px;height:44px;border:0;border-radius:50%;background:#ffdd85;color:#154a41;cursor:pointer}
+ .menue i{width:20px;height:3px;background:currentColor;box-shadow:0 6px,0 -6px}
+ .menue[aria-expanded=true]{background:#154a41;color:white}
+ .menue[aria-expanded=true] i{box-shadow:none;transform:rotate(45deg)}
+ .menue[aria-expanded=true] i::after{content:"";display:block;height:3px;background:currentColor;transform:rotate(90deg)}
+ .menue[aria-expanded=false]+.nav{display:none}
+ .nav{position:absolute;top:100%;right:3vw;width:min(94vw,21rem);display:grid;padding:.75rem;background:#fffae9;border-radius:0 0 1.4rem 1.4rem;box-shadow:0 12px 20px #07192c44}
+ .nav a{justify-content:start;min-height:48px}
+ .einstieg{align-items:start;flex-direction:column;gap:1.2rem}
+ .jetzt{margin:0;max-width:100%}
+ .kueche{background-image:linear-gradient(#341928eb 45%,#36182833),url(/site-assets/images/chef-sort-pantry-trios-v2-1200.jpg)}
+}
+@media(max-width:760px){
+ .start::before{background:linear-gradient(#0a3a6e00 41%,#0a3a6e 63%)}
+ .start-text{padding:12rem 5vw 3.5rem;gap:.8rem}
+ .mtt-logo{width:min(59vw,16rem);margin:0 0 0 -.3rem}
+ h1{font-size:clamp(1.9rem,8vw,2.4rem)}
+ .start .aktionen{gap:.8rem;margin-top:.25rem}
+ .start .knopf{padding-inline:1.1rem;font-size:1rem}
+ .bald{font-size:.86rem}
+ .jetzt{gap:.6rem;padding:.75rem;font-size:.88rem}
+ .jetzt img{width:42px}
+ .jetzt::after{display:none}
+ .blatt img{width:31%}
+ .station{font-size:.78rem}
+ .tunnel{height:7rem}
+ .fuss::before{height:4rem;width:7rem;background-size:4rem,3rem}
+}
+@media(max-width:360px){.kopf .logo{width:38vw}.kopf-innen{gap:.25rem}.start .knopf{padding-inline:.75rem}}
+.tunnel.ausfahrt{top:-1rem;bottom:auto;transform:rotate(180deg)}
+@media(prefers-reduced-motion:reduce){.zug{position:relative;top:calc(var(--spur) * 3.8)}.jetzt:hover,.knopf:hover,.jetzt:active,.knopf:active{transform:none}}
+/* Tunnelportal aus der Vogelperspektive */
+.tunnel{height:calc(var(--spur) * 3.8);max-height:none;border-radius:44% 44% 12% 12% / 10% 10% 5% 5%;background:linear-gradient(90deg,#54463a,#967659 12%,#b79470 50%,#967659 88%,#54463a)}
+.tunnel::before{inset:0 7% 0;border-radius:45% 45% 0 0 / 10% 10% 0 0;border-top:calc(var(--spur) * .32) solid #251b19;background:linear-gradient(90deg,#33201844,transparent 45%,#33201855),repeating-linear-gradient(#846043 0 3px,#c3a683 3px 17px)}
+.tunnel::after{content:"";position:absolute;inset:22% -13% -4%;background:url(a/bilder/tree.webp) 0 20%/66% auto no-repeat,url(a/bilder/tree.webp) 100% 65%/73% auto no-repeat,url(a/bilder/tree.webp) 5% 100%/58% auto no-repeat}
+.wiese{background-color:#c1e6b0}
+.jetzt{--fokus:#16443a}
+.menue[aria-expanded=true]:active{background:#286d60}
+@media(hover:hover) and (pointer:fine){.menue[aria-expanded=true]:hover:not(:active){background:#21685d}}
+@media(max-width:760px){.start-text{padding-top:13.6rem}.einstieg .gross{font-size:1.04rem}}
+
+/* Store-A */
+.album{margin-top:clamp(2rem,4vw,4rem);min-width:0}
+.album-kopf{display:flex;align-items:center;gap:.6rem;margin-bottom:.6rem}
+.album h3{margin-right:auto;font-size:clamp(1.3rem,2.4vw,2.35rem);line-height:1.13;color:#103f38}
+.album button{flex:none;border:2px solid #126057;border-radius:50%;width:46px;height:46px;background:#fff9e9;color:#103f38;cursor:pointer;font:800 2rem/1 Figtree;padding:0 0 4px}
+.album button:disabled{opacity:.45;cursor:default}
+.fotoreihe{--abstand:clamp(.85rem,1.5vw,1.6rem);display:flex;gap:var(--abstand);overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-color:#17625a transparent;padding:8px 0 1.1rem}
+.fotoreihe a{flex:0 0 calc((100% - 3 * var(--abstand))/4);scroll-snap-align:start;border:4px solid #fff9e9;border-radius:1.35rem;overflow:hidden;box-shadow:0 5px 9px #18403138;cursor:zoom-in;background:#065453}
+.fotoreihe img{width:100%;aspect-ratio:9/16}
+.fotoreihe a:focus-visible{outline:4px solid #ffca31;outline-offset:-6px}
+@media(max-width:1000px){.fotoreihe a{flex-basis:calc((100% - 2 * var(--abstand))/3)}}
+@media(max-width:760px){.fotoreihe a{flex-basis:68%}}
+@media(max-width:480px){.fotoreihe a{flex-basis:85%}.album-kopf{gap:.3rem}}
+@media(hover:hover) and (pointer:fine){
+ .album button:enabled:hover{background:#ffdf81}
+ .fotoreihe a:hover{border-color:#f6b52f}
+}
+.album button:enabled:active{background:#126057;color:white}
+.fotoreihe a:active{filter:brightness(.85)}
+.album{padding-bottom:2.5rem}.wiese .d4{bottom:3.5rem;pointer-events:none}
+
+.download-banner{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:.45rem 1.5rem;padding:.75rem 1rem;background:#171717;color:#fff8e9;--fokus:#f0c967;text-align:center}
+.download-banner-copy{display:flex;flex-wrap:wrap;justify-content:center;gap:.1rem .7rem;font-size:.95rem}
+.download-banner strong{color:#f0c967}
+.banner-download{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:44px;background:#f0c967;color:#171717;font-size:.9rem;font-weight:800;text-decoration:none;padding:.45rem 1rem;border-radius:.5rem}
+.banner-download .icon{width:20px;height:20px}
+.banner-download:hover{background:#fff8e9;text-decoration:underline}
+.banner-download:active{background:#d3a33e}
+#silvester-bingo{scroll-margin-top:1rem}
