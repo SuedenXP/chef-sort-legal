@@ -21,7 +21,6 @@ for (const name of [
 
 let html = await readFile(resolve(root, 'index.html'), 'utf8');
 const christmasDownloads = /\s*<aside class="letter-download" id="weihnachtsvorlagen"[\s\S]*?<\/aside>/;
-if (!christmasDownloads.test(html)) throw new Error('Expected the Christmas download area.');
 html = html.replace(christmasDownloads, '');
 const banner = /<!-- download-banner:start -->[\s\S]*?<!-- download-banner:end -->/g;
 if ([...html.matchAll(banner)].length !== 1) throw new Error('Expected exactly one download banner.');
