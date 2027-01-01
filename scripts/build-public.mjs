@@ -1,4 +1,4 @@
-import { readFile, writeFile, mkdir, cp } from 'node:fs/promises';
+import { readFile, writeFile, mkdir, cp, rm } from 'node:fs/promises';
 import { resolve, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -23,7 +23,23 @@ let html = await readFile(resolve(root, 'index.html'), 'utf8');
 const christmasDownloads = /\s*<aside class="letter-download" id="weihnachtsvorlagen"[\s\S]*?<\/aside>/;
 html = html.replace(christmasDownloads, '');
 const banner = /<!-- download-banner:start -->[\s\S]*?<!-- download-banner:end -->/g;
-if ([...html.matchAll(banner)].length !== 1) throw new Error('Expected exactly one download banner.');
-if (!settings.silvesterBingoBanner) html = html.replace(banner, '');
+const bannerCount = [...html.matchAll(banner)].length;
+if (bannerCount > 1 || (settings.silvesterBingoBanner && !bannerCount)) {
+  throw new Error('Expected exactly one download banner when enabled.');
+}
+if (!settings.silvesterBingoBanner) {
+  html = html.replace(banner, '');
+  // Remove only seasonal build copies, including those left by a previous build.
+  for (const file of [
+    'downloads/silvester-bingo.pdf',
+    'downloads/silvester-familienbingo.pdf',
+    'reise/a/bilder/blatt-silvester-bingo.webp',
+    'reise/a/bilder/blatt-silvester-familienbingo.webp',
+    'silvester-promotion.js',
+    'silvester-promotion.css'
+  ]) {
+    await rm(resolve(output, 'site-assets', file), { force: true });
+  }
+}
 await writeFile(resolve(output, 'index.html'), html);
 console.log(`Public website prepared; New Year's Eve bingo banner ${settings.silvesterBingoBanner ? 'enabled' : 'disabled'}.`);
