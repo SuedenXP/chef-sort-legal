@@ -1,5 +1,19 @@
 # Asset- und Komponentenregister
 
+## Drei lokale Website-Entwürfe – 29.12.2026
+
+Auf Nutzerauftrag drei Entwürfe mit My Trading Train, nur lokal unter `.local-preview/public/entwuerfe/`, nicht veröffentlicht.
+Bilder: verkleinerte bzw. zugeschnittene WebP-Kopien eigener Spielaufnahmen aus `C:\Unity Projects\Project3d\Docs\Release\GooglePlay`
+(Rohaufnahmen, Handel-Portraet, Levelbilder-Ausbau, App-Icon) sowie vorhandener Website-Logos.
+Entwurf A nutzt zusätzlich Titelbild und Feature-Grafik (`Docs\Screenshots\variant-board`, daraus Panorama und freigestelltes Logo) sowie Sprites aus `Assets\Art\KGTrial` und `KGWorld\AnimalAtlas.png`. Originale unverändert, keine Bildgenerierung.
+
+Malbuchabschnitt in Entwurf A: Kartenhintergründe `welt-*.webp` sind Ausschnitte der eigenen Buchrückseiten (`site-assets/books/*-back.jpg`), Blattvorschauen `blatt-*.webp` zeigen jeweils Seite 1 der eigenen PDFs in `site-assets/downloads/`. PDFs und Coverdateien unverändert.
+
+Entwurf „Mischung“ (`entwuerfe/mix/`) verwendet Bilder aus Entwurf A und die vorhandenen Website-Bilder (Chef-Sort-Aufnahmen, Gegenstandsübersicht, YouTube-Vorschaubilder) sowie die vorhandene Schrift Titan One. Keine neuen Fremdinhalte.
+Schriften, lokal eingebunden, SIL Open Font License 1.1, Quelle github.com/google/fonts, Lizenztexte liegen in `entwuerfe/schriften/`:
+Bevan (The Bevan Project Authors), Figtree (The Figtree Project Authors), Bricolage Grotesque (The Bricolage Grotesque Project Authors);
+Titan One war bereits vorhanden. Keine Kosten, keine externen Verbindungen beim Seitenaufruf. Vor einer Veröffentlichung nur die Dateien des gewählten Entwurfs übernehmen.
+
 ## Weihnachtsgestaltung im Downloadbereich – 31.10.2026
 
 Auf ausdrücklichen Veröffentlichungsauftrag übernommen: Rot-grüner Banner,
@@ -329,3 +343,15 @@ oder Rechtefreiheit behauptet. Keine Fremddienste oder externe Ladeverbindungen.
 Die folgenden Angaben betreffen die zuvor verwendete Einzelvorlage.
 
 Vom Nutzer zum Webdownload bereitgestellte Datei: `C:\Users\anmel\Downloads\Lieber Weihnachtsmann_20261025_145612.pdf`. Unveränderte Webkopie unter `site-assets/downloads/brief-an-den-weihnachtsmann.pdf`, zwei deutsche Seiten, 1.305.145 Bytes; SHA-256 `f0cf1265b4387ea8d9f0b63769e823c38ecc64d5e3de6df960ade09563392722`. Creator/Producer laut PDF-Metadaten Canva, Autorin Suvi Virtanen. Herkunftsgrundlage ist die ausdrückliche Nutzerbereitstellung für den Download; keine gesonderte Lizenz-/Rechtekette vorgelegt und keine allgemeine Rechtefreiheit oder unabhängige Canva-Asset-Freigabe behauptet. Vorhandene Metadaten und Hinweise bleiben erhalten. Keine neue Bildgenerierung, Fremdschrift, Bibliothek, Einbettung, externe Ladeverbindung oder kostenpflichtiger Dienst. Die einfachen Downloadpfeile sind projektinternes Inline-SVG, keine fremde Iconbibliothek. Original in Downloads bleibt unverändert; lokale Prüfkopien und Screenshots bleiben in .local-preview/. Einbau über temporären Banner und dauerhaften Malbuch-Download, siehe docs/briefvorlage-download.md.
+
+## Entwurf D – Store-Galerie vom 29.12.2026
+
+Die lokale Vorschau nutzt acht Motive in je zwei Sprachen aus dem vom Nutzer benannten eigenen Store-Ordner `C:\Unity Projects\Project3d\Docs\Release\GooglePlay\Store-A` (de-DE und en-US). Die 16 PNG-Dateien liegen als bytegleiche Kopien unter `.local-preview/public/entwuerfe/d/store/`, mit Sprachkürzel und ursprünglicher laufender Nummer. Die Originale blieben unverändert. Keine zusätzlichen Kosten, externen Verbindungen oder neuen Fremdkomponenten. Nutzerauftrag für die lokale Vorschau, keine gesonderte Prüfung der kommerziellen Rechte an einzelnen Bildbestandteilen und keine Veröffentlichung.
+
+## Öffentliche Spieleseite My Trading Train
+
+Für die Spieleseite und Kachel beauftragte Originalgrafiken aus dem vom Nutzer bezeichneten Spielprojekt, Ordner `C:\Unity Projects\Project3d\Docs\Release\GooglePlay`. `My-Trading-Train-Icon-512.png` und `My-Trading-Train-Feature-1024x500-GooglePlay.jpg` wurden bytegleich als `my-trading-train/icon.png` und `feature.jpg` übernommen. Die Gameplay-Aufnahmen Brueckental, Quellenhalt, Frostsee und Vulkaninsel (DE/EN), Logo und Schriften werden aus dem bisherigen öffentlichen Bestand geladen. Grundlage für die kommerzielle Nutzung ist der ausdrückliche Auftrag des Spielanbieters zur Verwendung seiner eigenen Grafiken. Keine separate Prüfung der Rechtekette der Spielbestandteile. Keine neuen Drittanbieter, Lizenzkosten oder externen Ladeverbindungen.
+
+## Neuer Schriftzug – 01.01.2027
+
+Nutzerseitig vorgegebene Grafik aus dem eigenen Google-Play-Ordner von Project3d, My-Trading-Train-Feature-1024x500.png. Bytegleiche Kopie unter my-trading-train/feature.png für die Spieleseite und Linkvorschau. Die Startseite zeigt den Schriftzug per SVG-Ausschnitt mit petrolfarbener Kontur. Keine neuen Drittanbieter, Kosten oder externen Bildabrufe. Grundlage ist die Bereitstellung als eigene Store-Grafik, ohne separate Prüfung der Rechtekette.
